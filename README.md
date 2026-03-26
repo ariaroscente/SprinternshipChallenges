@@ -30,3 +30,11 @@ Each team should present:
 - Modeling approach
 - Evaluation results
 - Business recommendations
+
+## SET UP INSTRUCTIONS
+
+python -m venv venv
+source venv/bin/activate   # Mac/Linux
+venv\Scripts\activate      # Windows
+
+pip install -r requirements.txt
