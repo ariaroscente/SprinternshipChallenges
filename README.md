@@ -13,7 +13,7 @@ You will work in teams on a mock industry challenge using the CRISP-DM lifecycle
 Each challenge will have its own designated folder with it's problem statement and data. cd into your challenge project to access your data and read over the business problem and tasks
 - `cd` into your designated folder
 - For example:
-- `cd ClinicalPriority`
+- `cd 1_ClinicalPriority`
 - you can `ls` to check your directories
 - `cd ../` if you want to redo
 
